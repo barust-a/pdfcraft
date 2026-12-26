@@ -1,0 +1,51 @@
+%PDF-1.7
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 420 300] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> /Annots [6 0 R 7 0 R 8 0 R 9 0 R 10 0 R] >>
+endobj
+4 0 obj
+<< /Length 126  >>
+stream
+BT /F1 13 Tf 70 244 Td (first: delete) Tj 0 -50 Td (second: delete) Tj 0 -50 Td (third: keep) Tj 0 -50 Td (fourth: keep) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Type /Annot /Subtype /Text /Name /Comment /C [1 .82 0] /F 4 /Rect [200 190 220 210] /T (Ada) /Contents (reply to second) /IRT 9 0 R >>
+endobj
+7 0 obj
+<< /Type /Annot /Subtype /Text /Name /Comment /C [1 .82 0] /F 4 /Rect [40 240 60 260] /T (Ada) /Contents (first: delete)  >>
+endobj
+8 0 obj
+<< /Type /Annot /Subtype /Text /Name /Comment /C [1 .82 0] /F 4 /Rect [40 140 60 160] /T (Ada) /Contents (third: keep)  >>
+endobj
+9 0 obj
+<< /Type /Annot /Subtype /Text /Name /Comment /C [1 .82 0] /F 4 /Rect [40 190 60 210] /T (Ada) /Contents (second: delete)  >>
+endobj
+10 0 obj
+<< /Type /Annot /Subtype /Text /Name /Comment /C [1 .82 0] /F 4 /Rect [40 90 60 110] /T (Ada) /Contents (fourth: keep)  >>
+endobj
+xref
+0 11
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000282 00000 n 
+0000000460 00000 n 
+0000000557 00000 n 
+0000000711 00000 n 
+0000000851 00000 n 
+0000000989 00000 n 
+0000001130 00000 n 
+trailer << /Size 11 /Root 1 0 R >>
+startxref
+1269
+%%EOF

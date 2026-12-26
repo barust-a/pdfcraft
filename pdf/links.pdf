@@ -1,0 +1,51 @@
+%PDF-1.7
+1 0 obj
+<</Type /Catalog /Pages 2 0 R>>
+endobj
+2 0 obj
+<</Type /Pages /Kids [3 0 R] /Count 1>>
+endobj
+3 0 obj
+<</Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Contents 4 0 R /Resources <</Font <</F1 5 0 R>>>> /Annots [6 0 R 7 0 R 8 0 R 9 0 R 10 0 R]>>
+endobj
+4 0 obj
+<</Length 180>>
+stream
+BT /F1 14 Tf 72 720 Td (Solid blue link) Tj 0 -50 Td (Dashed red link) Tj 0 -50 Td (Underlined green link) Tj 0 -50 Td (Link without a border) Tj 0 -50 Td (Thick border link) Tj ET
+endstream
+endobj
+5 0 obj
+<</Type /Font /Subtype /Type1 /BaseFont /Helvetica>>
+endobj
+6 0 obj
+<</Type /Annot /Subtype /Link /F 4 /Rect [70 715 240 734] /C [0 0 1] /BS <</W 1 /S /S>> /A <</S /URI /URI (https://example.com/)>>>>
+endobj
+7 0 obj
+<</Type /Annot /Subtype /Link /F 4 /Rect [70 665 240 684] /C [1 0 0] /BS <</W 1 /S /D /D [4 3]>> /A <</S /URI /URI (https://example.com/)>>>>
+endobj
+8 0 obj
+<</Type /Annot /Subtype /Link /F 4 /Rect [70 615 240 634] /C [0 .6 0] /BS <</W 2 /S /U>> /A <</S /URI /URI (https://example.com/)>>>>
+endobj
+9 0 obj
+<</Type /Annot /Subtype /Link /F 4 /Rect [70 565 240 584] /C [0 0 1] /Border [0 0 0] /A <</S /URI /URI (https://example.com/)>>>>
+endobj
+10 0 obj
+<</Type /Annot /Subtype /Link /F 4 /Rect [70 515 240 534] /C [1 0 1] /BS <</W 6 /S /S>> /A <</S /URI /URI (https://example.com/)>>>>
+endobj
+xref
+0 11
+0000000000 65535 f 
+0000000009 00000 n 
+0000000056 00000 n 
+0000000111 00000 n 
+0000000272 00000 n 
+0000000501 00000 n 
+0000000569 00000 n 
+0000000717 00000 n 
+0000000874 00000 n 
+0000001023 00000 n 
+0000001168 00000 n 
+trailer <</Size 11 /Root 1 0 R>>
+startxref
+1317
+%%EOF
