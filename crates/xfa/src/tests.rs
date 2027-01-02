@@ -9664,3 +9664,21 @@ fn refreshing_a_value_charges_the_picture_output_to_the_live_form_allowance() {
     assert!(events_only.root.children[0].display_picture.is_none());
     assert_eq!(events_only.events, roomy.events);
 }
+
+/// A picture chosen again replaces the last one, also in a packet that declares no `xfa` prefix.
+#[test]
+fn a_second_picture_replaces_the_first_in_the_data() {
+    for (datasets, prefix) in [("datasets", ""), ("xfa:datasets", "xfa:")] {
+        let xmlns = if prefix.is_empty() { "xmlns" } else { "xmlns:xfa" };
+        let xdp = format!(
+            r#"<xdp:xdp xmlns:xdp="http://ns.adobe.com/xdp/"><template xmlns="http://www.xfa.org/schema/xfa-template/3.3/"><subform name="form"><field name="photo"><ui><imageEdit/></ui></field></subform></template><{datasets} {xmlns}="http://www.xfa.org/schema/xfa-data/1.0/"><{prefix}data><form xmlns=""/></{prefix}data></{datasets}></xdp:xdp>"#
+        );
+        let mut doc = pdfcraft_cos::Document::open(std::sync::Arc::new(crate::fixtures::shell(&xdp))).unwrap();
+        for (content_type, picture, base64) in [("image/png", b"one", "b25l"), ("image/gif", b"two", "dHdv"), ("image/png", b"one", "b25l")] {
+            let report = crate::write_data_image(&mut doc, &crate::som_to_path("form.photo"), content_type, picture, None).unwrap();
+            assert!(report.written && report.warnings.is_empty(), "{datasets} {base64}: {report:?}");
+            let data = crate::data_of(&doc).unwrap();
+            assert_eq!(data.text_at(&crate::som_to_path("form.photo")), Some(base64), "{datasets}");
+        }
+    }
+}
